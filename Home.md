@@ -1,7 +1,6 @@
-Welcome to the Boron-cluster-dihydrogen wiki!
-Here we keep trak to what is happening with the project.
+Welcome to the Boron-Cluster-Dihydrogen Wiki!
+Here we keep track of the latest updates and progress on the project.
 
 **May 2025**
 
-We have recieved revision request from the Journal. 
-Major revision
+    We have received a major revision request from the Journal.
